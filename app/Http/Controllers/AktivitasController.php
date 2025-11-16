@@ -24,12 +24,14 @@ class AktivitasController extends Controller
         'nama_aktivitas' => 'required|string|max:255',
         'deskripsi' => 'required|string',
         'tanggal' => 'required|date',
+        'nohp' => 'required|string',
     ]);
 
     Aktivitas::create([
         'nama_aktivitas' => $request->nama_aktivitas,
         'deskripsi' => $request->deskripsi,
         'tanggal' => $request->tanggal,
+        'nohp' => $request->nohp,
         'status' => $request->has('status') ? 1 : 0,
     ]);
 
@@ -43,6 +45,7 @@ class AktivitasController extends Controller
         'deskripsi' => 'required|string',
         'tanggal' => 'required|date',
         'status' => 'sometimes|boolean',
+        'nohp' => 'required|string',
     ]);
 
     $aktivitas = Aktivitas::findOrFail($id);
@@ -50,6 +53,7 @@ class AktivitasController extends Controller
         'nama_aktivitas' => $request->nama_aktivitas,
         'deskripsi' => $request->deskripsi,
         'tanggal' => $request->tanggal,
+        'nohp' => $request->nohp,
         'status' => $request->has('status') ? 1 : 0,
     ]);
 

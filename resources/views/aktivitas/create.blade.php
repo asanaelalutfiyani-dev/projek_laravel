@@ -14,6 +14,10 @@
                 <textarea class="form-control" id="deskripsi" name="deskripsi" rows="3" required></textarea>
             </div>
             <div class="mb-3">
+                <label for="nohp" class="form-label">No.HP</label>
+                <textarea class="form-control" id="nohp" name="nohp" rows="3" required></textarea>
+            </div>
+            <div class="mb-3">
                 <label for="tanggal" class="form-label">Tanggal</label>
                 <input type="date" class="form-control" id="tanggal" name="tanggal" required>
             <button type="submit" class="btn btn-primary">Simpan Aktivitas</button>

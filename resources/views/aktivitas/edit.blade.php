@@ -18,6 +18,10 @@
                 <label for="tanggal" class="form-label">Tanggal</label>
                 <input type="date" class="form-control" id="tanggal" name="tanggal" value="{{ $aktivitas->tanggal }}" required>
             </div>
+            <div class="mb-3">
+                <label for="nohp" class="form-label">No.hp</label>
+                <input type="date" class="form-control" id="nohp" name="nohp" value="{{ $aktivitas->nohp }}" required>
+            </div>
             <div class="mb-3 form-check">
                 <input type="checkbox" class="form-check-input" id="status" name="status" {{ $aktivitas->status ? 'checked' : '' }}>
                 <label class="form-check-label" for="status">Selesai</label>
